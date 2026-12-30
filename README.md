@@ -1,7 +1,7 @@
 # Tessera Bloom
 
 <!-- hbu-portfolio-badges -->
-[![Engine](https://github.com/James-HoneyBadger/Tessera_Bloom/actions/workflows/engine.yml/badge.svg?branch=main)](https://github.com/James-HoneyBadger/Tessera_Bloom/actions/workflows/engine.yml) [![License](https://img.shields.io/github/license/James-HoneyBadger/Tessera_Bloom)](https://github.com/James-HoneyBadger/Tessera_Bloom/blob/main/LICENSE)
+[![Engine](https://github.com/HoneyBadgerUniverseLLC/Tessera_Bloom/actions/workflows/engine.yml/badge.svg?branch=main)](https://github.com/HoneyBadgerUniverseLLC/Tessera_Bloom/actions/workflows/engine.yml) [![License](https://img.shields.io/github/license/HoneyBadgerUniverseLLC/Tessera_Bloom)](https://github.com/HoneyBadgerUniverseLLC/Tessera_Bloom/blob/main/LICENSE)
 <!-- /hbu-portfolio-badges -->
 
 A little garden of living patterns for iPhone, iPad and Apple Watch. Choose a
@@ -15,7 +15,7 @@ Open `PatternGarden.xcodeproj` in Xcode (the existing internal project name). Mi
 Run the engine checks with `Tests/run.sh`, and the iPhone interaction test
 using the PatternGarden scheme on an iOS simulator.
 
-An independent app; [TesseraGrid Lab](https://github.com/James-HoneyBadger/Tessera_Grid_Apple) remains the scientific tool.
+An independent app; [TesseraGrid Lab](https://github.com/HoneyBadgerUniverseLLC/Tessera_Grid_Apple) remains the scientific tool.
 
 [Available on the App Store](https://apps.apple.com/us/app/tessera-bloom/id6849184269) · [Support](https://honeybadgeruniverse.com/apps/tessera-bloom/support.html) · [Privacy policy](https://honeybadgeruniverse.com/apps/tessera-bloom/privacy.html)
 
@@ -23,4 +23,4 @@ An independent app; [TesseraGrid Lab](https://github.com/James-HoneyBadger/Tesse
 
 Original software and project documentation are MIT; artwork and marks are excluded. See [NOTICE.md](NOTICE.md).
 
-Maintained by James Temple as a personal project; existing copyright and third-party license notices remain in effect.
+Maintained in the Honey Badger Universe LLC GitHub portfolio; existing copyright and third-party license notices remain in effect.
